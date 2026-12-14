@@ -3,7 +3,7 @@ kind: Application
 version: v2
 metadata:
   name: loans
-  version: 0.1.0
+  version: 0.2.0
 environments:
   - name: pre
     type: preproduction
@@ -44,3 +44,4 @@ components:
     repo: progmise/loans-api
     version: "0.1.0"
     needs: []
+    infra: [loans-api-pre, loans-api-pro]
